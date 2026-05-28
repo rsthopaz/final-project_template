@@ -1,4 +1,4 @@
-# Network Programming - Assignment G01
+# Network Programming - Final Project [G04]
 
 ## Anggota Kelompok
 | Nama           | NRP        | Kelas     |
